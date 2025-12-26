@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+@import "react-slideshow-image/dist/styles.css";
+
+body {
+  background-color: #121230;
+  height: 100%;
+  width: 100%;
+  font-family: "Winky Sans", sans-serif;
+  color:rgb(246, 254, 246)
+
+}
+
+.App {
+  height: 100%;
+  background-color: cadetblue;
+  width: 100%;
+  font-style: normal;
+
+
+}
+
+.Toastify{
+  z-index: 5000000;
+}
+
+
+
+
